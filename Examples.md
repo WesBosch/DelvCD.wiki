@@ -50,14 +50,14 @@ The first number represents horizontal movement, the second number moves vertica
 The first number represents icon width in pixels, the second is height. This will resize all icons to the specified size within this group at the same time when clicking the Resize button. Icons will not move when resized, this does not work for Bar elements and does not resize text labels.
 > You can Ctrl + Click these boxes to enter a precise number. You can also click and drag the boxes left or right to adjust them quickly.
 * ![checkbox] Recursive will change the size of icons inside of sub-groups within this group.
-* ![checkboz] Conditions will also made those changes to each icon's Conditions. 
+* ![checkbox] Conditions will also made those changes to each icon's Conditions. 
 
 ### Scale Resolution
 ![Scale Resolution](https://github.com/WesBosch/DelvCD/assets/63926174/b0b58654-8ed4-4dac-ab97-310c6cf6b3ff)
 
 This option is only avaliable when within a group. Similar to the above, this option allows you to scale elements by a set value. `1` = `100%`, so `0.5` would reduce the scale by half and `2` would double it. This is useful for making large adjustments for an imported UI, but may have unintended side-effects.
 > It is advised to make a backup of your config, or have an export string of your existing elements saved.
-* The ![checkbox] Scale Positions Only will scale each element's position relative to the group's origin point. It will not resize them.
+* ![checkbox] Scale Positions Only will scale each element's position relative to the group's origin point. It will not resize them.
 
 ## Visibility Tab
 ![Visibility Tab](https://github.com/WesBosch/DelvCD/assets/63926174/9e60603b-5365-4363-818f-450717aac40d)
